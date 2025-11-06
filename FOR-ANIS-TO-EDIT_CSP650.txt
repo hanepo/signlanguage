@@ -1,0 +1,1800 @@
+                         TABLE OF CONTENTS
+
+
+
+CONTENT                                                            PAGE
+
+TABLE OF CONTENTS                                                        i
+
+LIST OF FIGURES                                                        iii
+
+LIST OF TABLES                                                          iv
+
+LIST OR ABBREVIATIONS                                                   v
+
+CHAPTER 1 INTRODUCTION                                                  1
+ 1.1   Background of Study                                              1
+ 1.2   Problem Statement                                                3
+ 1.3   Project Aim                                                      5
+ 1.4   Project Objectives                                               5
+ 1.5   Project Scope                                                    5
+ 1.6    Project Significance                                            6
+   1.6.1    Deaf Community                                              6
+   1.6.2    Users                                                       6
+ 1.7   Outline of the proposal                                          6
+ 1.8   Summary                                                          7
+
+CHAPTER 2 LITERATURE REVIEW                                             8
+ 2.1    Types of Sign Language (SL)                                     9
+   2.1.1    American Sign Language (ASL)                               10
+   2.1.2    Malaysian Sign Language (BIM)    Error! Bookmark not defined.
+   2.1.3    British Sign Language (BSL)                                11
+ 2.2    Recommendation Techniques                                       12
+   2.2.1    Decision Tree                     Error! Bookmark not defined.
+   2.2.2    Rule-Based                        Error! Bookmark not defined.
+   2.2.3    Template Matching                 Error! Bookmark not defined.
+   2.2.4    Comparison of Recommendation Techniques                     16
+ 2.3    System Platform                                                16
+   2.3.1    Mobile Application                                         17
+   2.3.2    Web-Based System                                           18
+ 2.4   Methodology                                                     19
+                                     i
+   2.4.1   Waterfall                                 20
+   2.4.2   Agile                                     21
+   2.4.3   Iterative and Incremental                 22
+   2.4.4   Comparison of Development Methodologies   23
+ 2.5    Related Work                                 25
+   2.5.1    MSL Translator                           25
+   2.5.2    Lingvano                                 26
+   2.5.3    BIM Sign Bank                            26
+ 2.6   Discussion                                    27
+ 2.7   Chapter Summary                               28
+
+CHAPTER 3 METHODOLOGY                                29
+ 3.1   Iterative and Incremental Methodology         29
+ 3.2   Phases                                        31
+ 3.3   Summary                                       40
+
+REFERENCES                                           41
+
+APPENDICES                                           45
+   APPENDIX A : SUPPORTING EVIDENCE                  46
+   APPENDIX B : SURVEY DATA                          47
+
+
+
+
+                                      ii
+                             LIST OF FIGURES
+
+
+
+
+FIGURE                                                                        PAGE
+
+Figure 1.1 Survey response identify barriers to communicating with the Deaf          2
+Figure 1.2 Survey response the importance of Malaysians learn basics of BIM.         3
+Figure 1.3 MSL Translator on App store                                               4
+Figure 1.4 Malaysian Sign Language (BIM) keywords on Google Play Store Error!
+Bookmark not defined.
+Figure 2.1 Overview of Literature Review                                             8
+Figure 2.2 Waterfall Methodologies ( Source : Yahya & Maidin,2022)               20
+Figure 2.3 Agile Methodologies (Source : Omonije, 2024)                          21
+Figure 2.4 Incremetal Methodology ( Source : Precious & Akpofure, 2021a)         22
+Figure 2.5 MSL Translator Mobile Application                                     25
+Figure 2.6 Lingvano application                                                  26
+Figure 2.7 BIM Sign Bank website interface                                       27
+Figure 3.1 Iterative and Incremental Model for SIGNLINK : Real-Time Translation of
+Malaysian Sign Language (BIM), (Sources : Precious & Akpofure, 2021b)            30
+
+
+
+
+                                         iii
+                               LIST OF TABLES
+
+
+
+TABLE                                                                     PAGE
+
+Table 1.1 Outline of the proposal                                                6
+Table 2.1 Comparison of Recommendation Techniques                            16
+Table 2.2 Comparison of Development Methodologies                            24
+Table 3.1 The project framework for SIGNLINK : Real – Time Translation of
+Malaysian Sign Language (BIM)                                                31
+Table 3.2 Question and Answer with Encik Hafizan, Association Secretary      33
+Table 3.3 Question from survey from sessions                                 35
+Table 3.4 Hardware specification                                             39
+Table 3.5 Software specifications                                            39
+
+
+
+
+                                        iv
+         LIST OR ABBREVIATIONS
+
+
+ASL      American Sign Language
+BIM      Bahasa Isyarat Malaysia
+BSL      British Sign Language
+CNN      Convolutional Neural Networks
+CPU      Central Processing Unit
+CSS      Cascading Style Sheets
+DCD      Domain Class Diagram
+GPU      Graphic Processing Unit
+HDR      High Dynamic Range
+HTML     Hypertext Markup Language
+LSTM     Long-Short Term Memory
+MFD      Malaysian Federation of Deaf
+MSL      Malaysian Sign Language
+MVC      Model,View, and Control
+RNN      Recurrent Neural Network
+SDD      System Design Document
+SDJO     Society Deaf of Johor
+SDLC     Software Development Lifecycle
+SL       Sign Language
+TFLITE   Tensor Flow Lite
+UI       User Interface
+UX       User Experience
+XML      Extensible Markup Language
+
+
+
+
+                           v
+                                   CHAPTER 1
+
+
+
+                               INTRODUCTION
+
+
+
+
+This proposed system is entitled SIGNLINK : Real-Time Translation of Malaysian
+Sign Language (MSL). This chapter contain the details about the project background
+that Deaf community and normal people has faced the challenges to communicate with
+each other. The aims of the project and objectives also highlighted in this chapter. The
+project scope, project significance and summary are included in this chapter.
+
+
+
+1.1 Background of Study
+
+
+      Society Deaf of Johor (SDJO) was established in 1997 and located in Jalan
+      Yahya Awal, Bandar Johor Bahru. It is a charitable organization that dedicated
+      to support the deaf community in various forms of services. Communication
+      plays an important role in daily life. Deaf community in Malaysia use Malaysia
+      Sign Language (MSL) as primary mode of their daily communication. A survey
+      was designed by the researcher and distributed an online survey through
+      Facebook. The     participants consisted of Malaysian respondent. The main
+      purposes of the survey is was to collected data about awareness, usage and
+      perceptions of Malaysian Sign Language (MSL). However, based on the survey,
+      59.1% general public in Malaysia are not familiar with sign language, which
+      makes it difficult for those with hearing impairments to express themselves or
+      be understood, especially in public or social situations when interacting with
+      hearing individuals.
+
+      Additionally, based on survey shows that 22.7% respondent from general public
+      in Malaysia highlight that awareness about the Malaysian Sign Language (MSL)
+      is still not relatively among them, that is because they lack of exposure towards
+
+                                           1
+Malaysian Sign Language (MSL). Sign language is rarely included in
+mainstream education or public awareness campaigns, which they are not
+recognizing its importance or even knowing it exits. Malaysian Sign Language
+(MSL) is not widely represented in media, government services or everyday
+environments, which 54.5% of respondent from the survey agreed that they are
+lack of knowledge about the sign language. Without consistent exposure or
+encouragement to learn sign language, most Malaysians remain unaware of how
+it supports the Deaf community’s ability to engage fully in society. Sign
+language should respected and understood as an important part of
+communication in Malaysia.
+
+
+To support this study, a survey was conducted by using Google Form platform
+to collect data among the general public in Malaysia to identify the
+communication barriers between hearing individuals and the deaf community.
+
+
+
+
+       Figure 1.1 Survey response identify barriers to communicating with the Deaf
+
+
+ From the survey in Figure 1.1, shows that a majority of respondents identified
+ lack of sign language knowledge (54.5%) as the biggest barrier, followed by
+ lack interpreters (22.7%) and lack of awareness (18.2%).
+
+
+
+ Based on the Figure 1.2, it is clear that the majority of Malaysians agree on the
+ importance of learning the basics of Malaysian Sign Language (MSL).
+ Therefore, from the survey also highlights the need for a supportive tool or
+
+
+                                        2
+     application that can help to bridge the communication gap and make more
+     interactions more accessible.
+
+
+
+
+           Figure 1.2 Survey response the importance of Malaysians learn basics of MSL.
+
+
+
+1.2 Problem Statement
+
+    Although there has been an increasing demand in encompassing communication
+    support equipment, but there is still a limits as to the local language use through
+    real-time sign language translation platforms. Moreover, there are lack of
+    available and specific learning modules representative to the Malaysian Sign
+    Language (MSL), and therefore, both of deaf community and the general public
+    find it as a challenging to learn and interact. Further elaboration on each of these
+    problems are as follows :
+
+    a) Lack of resources learning modules that support Malaysian Sign Language
+       (MSL).
+
+
+       Based on online interview with Encik Hafizan, Association Secretary at
+       Society Deaf Of Johor (SDJO) on 7th May 2025, he mentioned that they are
+       currently using BIM Sign Bank website as a tool to learn Malaysian Sign
+       Language (MSL). However, the websites does not support any real-time
+       translation. Most existing sign language application available on platforms
+       like Google Play Store or App Store focus primarily on American Sign
+       Language (ASL) which limits their usefulness for deaf people in Malaysia.
+                                            3
+   In addition, I conducted research through the Google Play Store and
+   discovered that there are no existing application that provide a learning
+   module specifically for Malaysian Sign Language (MSL), despite the
+   presence of several apps related to American Sign Language (ASL) only. The
+   lack of localized applications indicate sufficient support for users who
+   depends on Malaysian Sign Language (MSL), potentially limiting their
+   ability to communicate, education opportunities and social involvement.
+
+
+b) Limitation of existing platforms for real-time translation communication.
+
+   Another research of applications on the App store to address sign language
+   translation in Malaysia, that called as MSL Translator mobile application that
+   developed by Muhammad Wafiq Haji Abd Zafirul. Its scope is still limited,
+   his application has limitation supports the recognition of hand signs for the
+   alphabets A-I and K-Y, and few common gestures such “You”, “Your” and
+   “I Love You”. The MSL Translator application is still undergoing
+   improvements and some bugs are currently being fixed by the developer.
+
+
+
+
+                       Figure 1.3 MSL Translator on App store
+
+
+
+
+                                     4
+1.3 Project Aim
+    The project aim to develop the application of SIGNLINK : Real - Time
+    Translation of Malaysian Sign Language (BIM) to helps bridge the gap between
+    the deaf community and the public to communicate unreservedly.
+
+
+
+1.4 Project Objectives
+
+    There are three objectives of the project, which are :
+     a) To gather and analyse data requirements from Society Deaf of Johor
+        (SDJO) and the general public in Malaysia.
+     b) To design mobile-based application for Deaf community and the public
+        based on analyzed requirements.
+     c) To develop mobile application of SIGNLINK : Real-Time Translation of
+        Malaysian Sign Language (MSL).
+
+
+
+1.5 Project Scope
+    This project focuses on the development of mobile-based application capable of
+    recognizing and translating Malaysian Sign Language (MSL) gestures into a
+    written text. The scope of this system is limited to defined a set of commonly
+    the used of BIM gestures such as daily communication phrase and basic words.
+    An interview with Encik Hafizan and survey conducted among general public in
+    Malaysia. This mobile application will be developed by using Flutter is a cross-
+    platform development framework that enables the app to be used on both android
+    and iOS versions. In order to track the hand movements, the project using
+    MediaPipe, a real-time hand tracking tool to extract the landmark data like the
+    finger positions and the orientation of the hand from camera input. The project
+    implements a Decision Tree method to predict the class of signs using the
+    features found in the hand landmarks (such as finger, angles or distances). It fits
+    better on smaller projects and does not require so much training data.
+
+
+
+
+                                         5
+ 1.6 Project Significance
+     The significance of this project is for deaf community and public user in
+     Malaysia who will benefit from the mobile application for translating the sign
+     language into text and for learning purposes. This system has a potential to helps
+     the communication gap between the deaf and the general public.
+
+1.6.1 Deaf Community
+               a) Helps translate sign language (MSL) into a text.
+               b) Makes communication with user easier in daily situations.
+
+ 1.6.2 Users
+                a) Easy to understand and communicate with deaf people.
+                b) Can use tool for learning and recognizing Malaysian Sign
+                    Language (MSL).
+
+
+
+ 1.7 Outline of the proposal
+      There are three chapters in this proposal which are in the table below :
+
+
+                                  Table 1.1 Outline of the proposal
+
+       Chapter 1 : Introduction            In this chapter covered an overview and introduces
+                                           the background of the project.
+
+
+       Chapter 2 : Literature Review       This chapter is review literature, covering existing
+                                           system, made a comparison between different sign
+                                           languages and any relevant technologies such as
+                                           machine learning.
+
+
+       Chapter 3 : Methodology             This chapter explains the used of methodolody that
+                                           will be use for the development of this project.
+                                           Including the data collection, system design
+                                           development     tools   and   the   overall   of   the
+                                           development process.
+
+
+
+
+                                             6
+1.8 Summary
+   This chapter present the SIGNLINK : Real-Time Translation of Malaysian Sign
+   Language (MSL) is a mobile-based application designed to translate Malaysian
+   Sign Language (MSL) into written text language to support daily
+   communication. The goal of this project is to bridge the communication gap
+   between the deaf community and the general public by providing accessible
+   translation of hand gestures into writing text formats. SIGNLINK is localized
+   specifically for Malaysian users and focuses on daily conversational signs. The
+   mobile application is developed using Flutter and intergrates MediaPipe for real-
+   time hand landmark detection. Then analyzed using a Decision Tree technique,
+   which classifies gesture without requiring large datasets or complex training
+   models. Finally, the proposal outline summarizes the format of the proposal
+   document which would be divided into 3 chapters namely Chapter 1
+   (Introduction), Chapter 2 (Literature Review) and Chapter 3 (Methodology).
+
+
+
+
+                                       7
+                                    CHAPTER 2
+
+
+
+                            LITERATURE REVIEW
+
+
+
+
+This chapter will discuss the literature review of SIGNLINK : Real-Time Translation
+Of Malaysian Sign Language (MSL). This chapter’s information is entirely derived
+from reputable plublications about the project, including books, journals, article and
+other materials.
+
+
+
+
+                              Figure 2.1 Overview of Literature Review
+
+
+
+
+Figure 2.1 describes the overview of the topics that studied in this chapter. The research
+topics are related to the project and consists five different subtopics, which are
+Malaysian Sign Language (BIM), methodology, recommendation techniques, system
+platform and related work. A discussion about the software development methodology
+used for this project, suitable system platform to implement this project, the types of
+assesment should be included in the system for tracking student progress.
+
+                                             8
+2.1 Sign Language (SL)
+
+    Sign Language is a visual of manual language and uses body languages, facial
+    expression, and hand gestures to communicate a meaning. Sign Language serves
+    as a crucial communication medium for both deaf and hearing-impaired
+    communities. Sign Language communicates through gestures, referred to as
+    signs. Each signs is uniquely that defined by three components, which
+    handshape, the position of the hands are held, and the movement of the hands
+    and body (Modi et al., n.d, 2024). Sign languages are different by country and
+    are used for variety of purposes. Despite this, sign languages are represented
+    different signs and symbols across the world. American Sign Language (ASL)
+    is widely used in the United States. Each of these countries has their own unique
+    features by shaped their cultural and social factors. ASL is a complete natural
+    language that has the same linguistic properties as spoken languages, with
+    grammar that differs from English. While, in Malaysia, Malaysian Sign
+    Language (MSL or Bahasa Isyarat Malaysia) is the major language of deaf
+    people in Malaysia. It emerged at the time of formation of Malaysian Federation
+    of the Deaf (MFD) that created in 1998 and it has an American Sign Language
+    (ASL) foundation but two are considered as different languages (Sofiah Sajap et
+    al., 2020). In addition, this project are focusing on Malaysian Sign Language
+    (BIM) since Moreover, in the United Kingdom their sign language are known as
+    British Sign Language (BSL) which serves as the first or preferred language for
+    a significant number of deaf people. Estimated that 125,000 deaf adults and
+    20,000 children use BSL. Although British Sign Language (BSL). Malaysian
+    Sign Language (MSL), and American Sign Language (ASL) may express similar
+    vocal meaning but they have their own sign languages for example on their
+    sounds of pronounced, vocabulary and their hand posture (Kolivand et al., 2022).
+
+
+
+
+                                        9
+2.1.1 Types of Sign Language (SL)
+     American Sign Language (ASL) has greatly impacted are keyed towards
+     different nations especially in the development and education of sign
+     languages. This power is seen with the borrowing of ASL aspects in other sign
+     languages, and the educational approach to the deaf community worldwide
+     (Sendek et al., 2023). American Sign Language (ASL) is a visual language
+     which is complete on its own in that it is used mainly by the deaf community
+     in both the United States and Canada.
+
+     Futhermore, it possesses the semantics, a linguistic structure of its own that is
+     not the same as English spoken, and is critically important in day-to-day
+     communication among the Deaf people. In North America, many deaf people
+     speak ASL as the main language. It is an elaborate rich language that uses hand
+     signs, facial expression and body positions to communicate. ASL is just like
+     spoken languages, in the sense that it is expressive and subtle as well, it is an
+     important communication tool among the deaf individuals. Sign language
+     including ASL is thought to be older than the spoken language and has very
+     broad history in human communication dating back (Panić, 2023). ASL
+     incorporates both the static signs as well as dynamic movement of hands, a
+     factor that poses problems in recognizing and translating it. Bahasa Isyarat
+     Malaysia (BIM) follows the same characteristics, and different attention has to
+     be paid to movements, hand placement, and gesture flow (Sagar & Vandana
+     Choudhary, 2020).
+
+
+
+2.1.2 How Sign Language Works
+     In Malaysia, we are focuses on our own sign language which Malaysian Sign
+     Language (MSL) also often referred to as Bahasa Isyarat Malaysia (BIM). The
+     journey of Bahasa Isyarat Malaysia (BIM) began in 1954 with establishment
+     of the Federation School for the Deaf (FSD) in Penang. Interestingly, research
+     indicates that deaf students at FSD naturally developed their own unique sign
+     words through gestural communication outside of their classroom (Saiful Bahri
+     et al., 2023). Malaysian Sign Language (MSL) indicates a connection with
+     American Sign Language (ASL) which largely due to the efforts of Mr.Tan Yap
+                                        10
+     that dedicated spent a year to learning and then went on to bring ASL into
+     Malaysia to help the deaf (Darul Ridzuan, n.d.). Bahasa Isyarat Malaysia
+     (BIM) language holds significant governmental recognition, having been
+     officially acknowledged by the Malaysian government in 2008. Its official
+     status designates it as the principal means of communication for and among
+     deaf and impaired hearing individuals, particularly within formal contexts such
+     as official broadcasts and declarations. A characteristic of MSL is its dialectal
+     variation, with different forms of the language observed across various states
+     within Malaysia. This regional diversity reflects the organic evolution of the
+     language within different communities (Hao et al., 2022).
+
+
+
+2.1.3 British Sign Language (BSL)
+
+     British Sign Language BSL is a comprehensive and elaborate visual language
+     mainly applied by the deaf people in UK. BSL has its own set of grammar and
+     wording hence it is a unique language. Another possible characteristic of BSL
+     is the movement of the mouth that tends to incorporate the aspects of the
+     pronounced English. They are not necessarily parts of the signs and can be
+     considered some kind of visual language blurring. Mouthing and expression
+     also have different degrees of usage in people and are dependent on social and
+     linguistic reasons contributing to the multimodal and dynamic characteristics
+     of BSL. Also, there is some regional variation in the vocabulary used and
+     signing style in BSL meaning the UK has a lot of regional and cultural
+     diversity. Speech feature integration by mouthing also demonstrates such
+     phenomenon as code-blending and translanguaging, with two or more
+     languages or modes of language simultaneously being deployed (Proctor &
+     Cormier, 2023). Moreover, due to their deficiency in assessment skills, a
+     majority of learners may overrate their level of fluency and decoding
+     proficiency, causing the incompatibility between the prospective and the real
+     estate. Such overconfidence may prevent the improvements of important skills.
+     The challenges may things that slow down their knowledge gain in acquiring
+     and using BSL and also these challenges may serve as bottlenecks in the course
+     of learning. Collectively, these aspects present an idea of a complicated process
+                                        11
+     of learning BSL and the importance of the extensive, immersive, and
+     encouraging learning environments (Watkins et al., 2022).
+
+
+
+2.2 Recognition Model
+
+    Implementing a mobile application productively should be based on a planned
+    feature suggestions and tools choice. Recommendation techniques also help to
+    enhance quality and maintainability of software development by providing a
+    method name recommendations for software maintainability predictions,
+    facilitate decision-making, and improve code or anything that related to the
+    project (Zhang & Luo, 2024). In this project, three appropriate recommendation
+    techniques have been working in real-time hand gesture recognitions which
+    namely, Decision Tree, Rule-Based System and Template Matching. These
+    methods are chosen in view of being simple, quick in their implementation, and
+    capable of working with small datasets
+
+
+
+2.2.1 TensorFlow
+     The sign language is a type of communication used by relying on the uses of
+     body gestures, especially movement of the hands. It is utilized when verbal
+     communication cannot be used or is not feasible (Pandian et al., 2023).
+     Decision Tree algorithms are important in sign language recognition, as it is an
+     organized way of classifying the gestures using features generated with the
+     motions of the hands. The fact that this algorithm is interpretable and performs
+     well on categorical data makes them especially valuable in this case because
+     the discrete gestures of the sign language need to be detected. They could be
+     applied in determining vital attributes of video frames or images, including the
+     position and direction of motion of hands, and these shape crucial to the process
+     of identifying signs.
+
+     The identification of hand gestures by Decision Tree ( DT ) is an important
+     study field in human-computer interaction that makes use of diverse tools in
+     the field of machine learning to read the gestures of a human being. The
+     advantage of Decision Trees is that they are simple and readily understood and
+                                        12
+     therefore, appropriate in real-time modules (Noble et al., 2023). In this
+     overview, decision trees will be addressed in terms of their success in the hand
+     gesture recognition.
+
+     Decision trees do not demand a lot of pre-processing of data. They can work
+     with categorical and numerical data but there is no necessity to normalize or
+     scale them. This made them easy to use and effective in different sets of data.
+     Gesture recognition is an application that fits well into decision trees since
+     multi-class classification applications are easily handled in decision trees
+     (Agab & Chelali, 2023).
+
+     Decision Trees are also a good choice in hand gesture based applications such
+     as sign language recognition, as they are simple, interpretable, and work with
+     multi class classification. The introduction of such methods as decision trees
+     enables the system to identify common reminders of hand language effectively,
+     so that it can be used when communicating in real-life situations.
+
+
+
+
+2.2.2 MediaPipe
+     Hand gesture recognition using the rule-based technique is a major research
+     field especially in increasing the human-computer interaction (HCI). The
+     methods frequently use the division and categorization of hand actions using
+     the rules of classification in real-time process and serve a variety of shows that
+     include communications and gaming as well as healthcare. Rule based systems
+     involve a set of predefined rules to define decisions or classification. Within
+     the domain of gesture recognition, these rules assist the system to recognize
+     and decode the hand gestures using certain distinct attributes. Rule based
+     techniques refer to systematic methods, which employ predefined rules to
+     determine the actions and processes within different fields. The effectiveness
+     of these methods is especially high in cases where there are well defined
+     criteria which can be used to arrive at easy classification, prediction and
+     decision support.
+
+
+
+                                        13
+The rule-based algorithm is employed to understand hand gestures with the
+help of evaluating landmarks data processed by MediaPipe. Every rule has an
+antecedent setting particular terms according to the position of hands or fingers
+and consequent defining the corresponding matching gesture. As an
+illustration, when the thumb is straight and the rest are folded, the rule will
+determine this action as a ‘Thumbs Up’ sign. The technique is rather applicable
+to the project as it is comprehensible, simple, and does not demand large data
+and complicated training. It is as simple as comparing real-time hand positions
+and a set of rules and dispensing the corresponding sign. it is very flexible and
+performs    quickly    enough     in    commonly     encountered     day-to-day
+communication, which makes the method useful and feasible in an application
+such as SIGNLINK : Real – Time Translation of Malaysian Sign Language
+(BIM) as a lightweight mobile application (Azmi et al., n.d.).
+
+The application of rule-based system of hand gesture recognition in case of this
+project is to do the translation of visual hand data into a meaningful output in
+sign language which is made possible by a predetermined set of conditional
+rules. The benefits to using a rule-based system support approach in the project,
+the first of which is the compatibility with the objectives of the system which
+real-time oriented recognition and convenient interaction with the user. As
+highlighted by (Zhu et al., 2022), rule-based approaches also allow a guided
+approach to recognition with the logic intuitively flowing through the use of if-
+then conditions which increases clarity and accuracy. In case a gesture is not
+identified or is ambiguous, rules can be added, changed without the need to
+retrain a whole model, which is an aspect of flexibility and adaptability The
+ability to be accurate may be influenced by minor imprecisions in the
+arrangement of the hand or temporal sensor noise. Nonetheless, the rule-based
+model provides a light solution, that can be readily comprehended, to identify
+the specific number of signs to use daily in the Malaysian Sign Language
+(BIM).
+
+
+
+
+                                   14
+2.2.3 Convolutional Neural Network (CNN)
+     Template matching is a basic pattern recognition method that performs
+     comparisons between a current image or hand gesture to one of a set of stored
+     examples, called templates. This system would match the captured picture of a
+     hand gesture to the templates that obtain the best match (Abdillah et al., 2023).
+     In this project, this technique allows identifying the form and location of the
+     hand of a user coded object using MediaPipe landmarks with stored templates
+     of recognizable sign language signs. Moreover, the live hand position is close
+     to any of the templates, the system identifies and shows the appropriate sign.
+
+     This techniques is simple to realize but does not need training data and is suited
+     to real time detection of fixed and well-defined hand gestures on mobile
+     devices. The functionality consists in comparing a new position of the hand in
+     front of the camera to the prepared templates of sign gestures. The input is
+     preprocessed by the system before matching as hand features relevant to
+     matching are identified and might even be simplified by converting into
+     another form that is easier to analyze.
+
+     The advantages of template matching in the proposed project as follows, the
+     automation of gestures recognition, reducing the necessity of a human to set
+     the rules manually or develop a complicated model training, and providing fast
+     and robust performance that is applicable to mobile applications. It is also less
+     reliant on huge dataset and so is ideal in light weight systems. Furthermore, the
+     system may be compared according to the level of recognition accuracy, speed,
+     and consistency of results related to various users and conditions. On the
+     whole, the technique of template matching can offer a straightforward but
+     effective method of making visual-to-text conversion aa a proposed in this
+     project, particularly the gesture frequently used and the gesture that is
+     immediately defined (Abdillah et al., 2023).
+
+
+
+
+                                        15
+2.2.4 Comparison of Recommendation Techniques
+
+
+                     Table 2.1 Comparison of Recommendation Techniques
+
+          Criteria        Decision Tree             Rule-Based          Template Matching
+
+      Data             Required dataset to      No data required,      Required template
+      Requirement      train model (Noble et    rules manual defined   dataset
+                       al., 2023)
+
+
+
+      Flexibility      Moderate – Need          High – rules can be    Low – Adding new
+                       retraining if add new    add or updated         signs means create
+                       signs                    without retraining     new templates
+                                                (Azmi et al., n.d.)
+
+
+     For the SIGNLINK : Real – Time Translation of Malaysian Sign Language
+     (BIM) project, Decision Tree is the most balanced and effective technique. It
+     provides a set of a sequential way to categorize hand gestures, where feature
+     extraction means the position of the fingers, direction of the hand which can be
+     apply using MediaPipe. Decision Trees are especially good at multi-class
+     classification, which is perfect in translating several discrete hand gestures. The
+     Decision Trees are scalable and easier to maintain compared to the rule-based
+     systems which depend on manually written codes of logic which prove harder
+     to maintain with increased sets of gestures. Decision Trees may not be as
+     comprehensive and advanced as AI models, such as CNNs, but they will
+     provide with a comprehensible logic, fine performance, and can easily even
+     handle real-time communication demands of a mobile app-all of this without
+     having to use deep learning. That is why Decision Tree is the suited option as
+     a mobile based for a gesture recognition system.
+
+
+
+2.3 System Platform
+
+
+    System platform is like the engines of the whole system. It doesn’t matter
+    whether users are accessing it via a mobile app or a web browser, it serves the
+    core foundation that supports both the Mobile Application and the Web-Based
+    System. It acts as a main framework that manages the essential functions such
+                                           16
+    as backend services,databases, user authentication and security protocols. This
+    approach the improvement of the efficiency, scalability and maintanability, as
+    updates or enhancements can be made at the platform level.
+
+
+
+2.3.1 Mobile Application
+
+
+     Software development based on mobile application has been developed
+     significantly, and this has been because of the growing need to have user-
+     friendly software and across the platform software. This development involves
+     has a different methodologies, tools, and user experience attributes that are
+     important in the development of mobile applications. Mobile applications are
+     typically designed for specific operation systems, offering a more customize
+     user experience. Mobile application have turned out to be basic tools across
+     several domains, ehancing learning, improving user experience, and supporting
+     individuals with specific needs. They are user interface (UI) and user
+     experience (UX) driven, and they ensure the accessibility and involvement of
+     various groups of users.
+
+
+     The smartphones now are become powerful computers just like the one being
+     used in business world. The mobile application reffrered to as desktops, pc. It
+     is a program created and deloped by the computer and formulated to operate
+     on iPhone, Android, Smartphones, tablets and other devices mobile equipment
+     (Sridevi & Ch. Nirmal Chand, 2020). As highloghted by (Yegen, n.d.), the
+     market of mobile applications is fast growing since the mobile platforms are
+     still enhancing their performance and the user demands of several types of
+     mobile applications have also become increasingly.
+
+
+     These mobile platforms are not flexible to develop as compared to the desktop.
+     The programming languages, tools, frameworks and APIs necessary to
+     complete the development process are platform specific. The native android
+     applications are coded in java program language in android studio integrated
+     development, while apple iOS applications are coded in the swift program
+
+                                       17
+     language with X Code tool (Eldeen & Mounir, n.d.). The compatibility of these
+     platforms poses a complicated requirements under which the applications
+     should be designed and supported with the same level. However, this paltform
+     dependency introduces challenges in compatibility and development,
+     consideration of tools, programming languages and user experience design.
+
+
+
+2.3.2 Web-Based System
+
+
+     Web-based system platforms are characterized by their diverse architectures
+     and components that facilitate connectivity, back and forth, and user
+     management. These platforms support various technologies to create flexible,
+     scalable, and secure environments for users. The interface of the system is
+     provided through the usual web technologies such as (HTML, CSS,
+     JavaScript), while the backend logic is processed on the server.
+     Communication with a system takes place through the browser and the
+     updating or a modification of data is made in real-time using the internet. Web-
+     based also are characterized by several key features that enhance their
+     functionality and user experience. These applications support internet
+     technologies to provide services that are accessible from various devices,
+     ensuring convenience and efficiency in software development. Website or web
+     is a collection of pages where digital information is carried, such as sound,text,
+     video or image or any combination fof it (Susanto et al., 2023). Among all of
+     these, which everyone can view it online using internet. While framework is a
+     container or framework of a site they have to develop. With this framework,
+     less time is spent in the development of a website and it is suitable.
+
+     Frameworks such as Boostrap and Progressive Web Apps (PWAs) increase
+     responsiveness so that apps can respond to various screen size and orientations
+     of the applications (Laipaka, n.d.). These represent a significant advancement
+     in web development, ehancing user experience and operational efficiency.
+     Bootstrap provides a responsive framework for designing web applications,
+     while PWAs combine the best features of web develop, which also offering
+     offline capabilities and improved performance. Thus, framework simplifies the
+
+                                        18
+     development process with pre-designed component, and its reducing the time
+     needed to build functional interfaces.
+
+     Another framework called a Laravel framework, this is one of a powerful tool
+     for web application development, which offering a range of features and
+     advantages that enhance efficiency and scalability. Basically, Laravel makes
+     use of the well known MVC pattern of architecture, which assists structuring
+     code in a better way. MVC pattern is divided through 3 layers which
+     coordination (controllers), logic (models), and to present data (views) (Thanh
+     Son Huynh et al., n.d.). Logic (models) represent the data and business logic
+     which its interacts with the database and handles data manipulation. While data
+     (views) is to manages the user interface, displaying data to users and capturing
+     user input. Coordination (controller) acts as an intermediary between the
+     Model and View which its receives input from the user for example clicking a
+     button, the it calls the appropriate model and returns the output to the view.
+     However, the an ideal framework is to build a structured, efficient, and scalable
+     web-based application systems.
+
+
+
+2.4 Methodology
+
+
+    A development methodology provides a systematic framework for the planning,
+    management, and progress of the software application development. The
+    function of the purpose is to lead a development through every stage of a project,
+    from its initial concept to final deployment including to ensures the efficiency,
+    quality and sucsess. In today’s competitve world, many organizations choose to
+    use better frameworks to help them deliver high-quality software more
+    efficiently. These frameworks are important because its support to improved
+    methods in the software development (Ganugapati & Prabhu, 2023).
+
+
+
+
+                                        19
+2.4.1 Waterfall
+
+
+     The Waterfal model is a traditional Software Development Lifecycle (SDLC)
+     approach, recognized for its sequential, linear progression through each phases.
+     This methodology involves six stage which analysis, design, development,
+     testing, implementation and maintainance.
+
+
+
+
+           Figure 2.2 Waterfall Methodologies ( Source : Yahya & Maidin,2022)
+
+
+     As described by (Alzeyani & Szabo, 2022) the requirements of Waterfall model
+     need to be clearly defined and fully understood before the work starts. Once
+     the development phase begins, there is no scope to change or update from the
+     original requirements. Each phase is carried out only one time throughout the
+     entire project. Waterfall model commonly preferred because its benefits, as
+     noted by (Yahya & Maidin, 2022) that its easy to manage, having a clearly
+     defined deliverables and milestones set before the project begins, well
+     organized project planning and initiation including the detailed overview of all
+     phases and tasks involved in the project.
+
+
+     Despite the advantages, waterfall may not be fit with SIGNLINK mobile
+     applications which its often involves changing requirements, frequent updates
+     and iterative improvements. The waterfall model is most suitable project that
+     have well-defined requirements and no changes are expected during the
+     development process.
+
+                                          20
+2.4.2 Agile
+
+
+     Agile software development typically refers to a flexibility, increased
+     teamwork and incremental delivery. This methods focus on repeating cycles of
+     designing, building, testing, improving, and getting feedback until the final
+     products meets the needs and goals. This approach is useful for managing
+     projects, gathering requirements, improving communication between team
+     members and the stakeholders including adding new ideas along the way.
+
+
+     Agile has one big advantage which its reduce the risk of the project failure
+     because changes can be made quickly, but sometimes Agile a bit hard to
+     understand which may cause confusion or stress for the team. Despite that,
+     Agile software development is one the most effective and widely used
+     approaches today like mobile applications (Fawareh et al., 2024).
+
+
+
+
+                Figure 2.3 Agile Methodologies (Source : Omonije, 2024)
+
+     As (Singh et al., 2024) Scrum is an Agile approach that used to manage and
+     control software and product development through of every progress. It follows
+     a set of timeline and works development cycles that called Sprints. Scrum
+     process includes three main roles which development team, Scrum master, and
+     the project or product owner. Sprint planning is a key of a Scrum meetings,
+     where to sets goals and chooses tasks for the Sprint.
+
+     On the whole, Agile is based on key principles like flexible planning, quick
+     adjustments, early delivery, customer satisfaction and continuous improvement
+
+                                          21
+     through repeated steps. These make Agile successful, widely used for
+     developing mobile applications.
+
+
+
+2.4.3 Iterative and Incremental
+
+
+     Iterative and incremental software development is a way to build software step
+     by step. This method is constitute for project management and software
+     engineering that intergrates iterative design alongside incremental delivery. It
+     emphasizes the critically of advancing a product through small increments,
+     where in each increment delivers a functional iteration. This method allows
+     teams to systematically collect user feedback in a timely manner and to
+     implement improvements based on observational data (Duc Toan, 2024).
+
+
+
+
+        Figure 2.4 Incremetal Methodology ( Source : Precious & Akpofure, 2021a)
+
+
+
+     This methodology exhibits similarities to the traditional Waterfall model. It
+     intergrates feedback loops and modular iteration cycles that may be utilized as
+                                          22
+     required following the design phase. It attach to a system to a system for the
+     development     and    implementation     of   technological    solutions.   The
+     determination of the number of iterations occurs during the requirements and
+     design phases (Bew, 2013).
+
+
+     Iterative development is a method of building software where the product is
+     developed through repeated cycles, or iterations. Instead of trying to complete
+     the whole system, teams can break the project into smaller parts and refine it
+     step by step. Mobile apps often have limited screens and functions per version,
+     which aligns well with breaking development into small increments. Each
+     iteration involves planning, designing, coding and testing. Incremental
+     approach breaks a project into smaller, manageable sections or its increments.
+     Instead of delivering everything at one time, it needs to be complete and release
+     every bit at a one time, and its suitable to the development of mobile
+     application. Each deliverables adds meaningful functionality and can be
+     evaluated on its own, allowing stakeholders to provide feedback early and often
+     (Chris Tozzi, 2025).
+
+
+     One of the main advantages of using iterative and incremental development is
+     that allows teams to deliver usable parts of the system early and improve them
+     over time through continuous feedback. By breaking down the project into
+     smaller, manageable (increments) and refining each through repeated cycles
+     (iterations), teams can quickly adapt to the changes, identify issues earlier, and
+     ensure the final product closely meets the users needs. This combined method
+     not only reduces risk and improves quality but also encourages stakeholder
+     involvement, making development more responsive and efficient (Rahul
+     Awati, 2023).
+
+
+
+2.4.4 Comparison of Development Methodologies
+
+
+     The selection of the right development method plays a big role in how
+     successfu a software project turns out. To make things clearer, the tables below
+     compares between Waterfall, Agile and Iterative and Incremental approaches.
+                                        23
+The comparison focuses on flexibility of each method, how well they can be
+handled of the user feedback, the documentation pratices of required and the
+suitable they are for mobile applications development project.
+
+
+             Table 2.2 Comparison of Development Methodologies
+
+       Criteria                Waterfall                Agile           Iterative and
+                                                                        Incremental
+      Flexibility         Low – Changes are        High - Changes        Moderate -
+                              costly once         can be made at any   Allows changes
+                           development starts      time during the        between
+                              (Mokhtar &            development.          iterations
+                            Khayyat, 2022)                              (Pargaonkar,
+                                                     (Gill, 2025)
+                                                                            n.d.)
+
+
+
+    User Feedback         Collected only at the     Frequent and       Collected after
+     Intergration                 end                continuous        each increment
+
+
+
+    Documentation                Heavy            Lightweight, since     Moderate,
+                            documentation         its just enough to   documentation
+                                                     guide work        improves over
+                                                                            time
+
+
+
+ Suitability for Mobile    Poor to moderate,        Execellent, to       Very good,
+         Apps                suitable when        emphasizes rapid     increments adds
+                            reuqirements are         and support        new features
+                          fixed and unlikely to        iterative        and iterations
+                           change, its rare in      development.          allow for
+                          mobile development                             refinement.
+
+
+
+
+                                     24
+2.5 Related Work
+
+
+    This project refers to three related sign language applications which are MSL
+    Translator, Lingvano, and BIM Sign Bank as reference for understanding
+    different approaches in sign language technology. These applications reveals a
+    variety of capabilities which real-time translation, and structured learning parts.
+    The study of these tools give a basis to understand the strengths and weakness
+    in current exist solutions which can be improved by this project.
+
+
+
+2.5.1 MSL Translator
+     MSL Translator is a mobile application that developed by Muhammad Wafiq
+     Haji Abd Zafirul. This mobile application is real-time translation and his
+     application has limitation supports of hand signs for the alpahabets and few
+     common words gestures. The MSL Translator application is still undergoing
+     improvements.
+
+
+
+
+                     Figure 2.5 MSL Translator Mobile Application
+
+
+
+
+                                         25
+2.5.2 Lingvano
+     Lingvano is a mobile and web-based application designed to help users learn
+     sign language in accessible and engaging way. It provides structured lessons
+     for beginners, combining video demonstrations by signers with interactive
+     activities such as vocabulary practice, quizzed and real-time signing exercises.
+     Lingvano focuses on primarily on American Sign Language (ASL) but its
+     learning methodology is applicable to other sign language (Lingvano – Learn
+     Sign Language Online., n.d.).
+
+
+
+
+                               Figure 2.6 Lingvano application
+
+2.5.3 BIM Sign Bank
+     BIM Sign Bank On-line is an on-line database/reference system that offers a
+     large repertoire of signs that are used within Bahasa Isyarat Malaysia (BIM),
+     which is the registered sign language used by the Deaf in Malaysia. Created by
+     the Malaysian Federation of the Deaf (MFD), the platform includes videos and
+     a description of signs grouped according to topics including communicating on
+     a daily basis, education, and technology. Being a useful source of learning to
+     the Deaf people, sign language interpreters, educationists and the general
+     community, it can play a significant role in standardizing and popularising the
+     utilisation of BIM throughout Malaysia without destroying its linguistic and
+     cultural specifics.
+
+
+
+
+                                        26
+                               Figure 2.7 BIM Sign Bank website interface
+
+
+
+2.6 Discussion
+    This chapter discusses the types of sign language (SL), reccomendation
+    techniques, system platform, methodology and related work of the project. In
+    chapter 2.1. the types of sign language that suitable with this project is Malaysian
+    Sign Language (BIM). It is because, the fact there is Bahasa Isyarat Malaysia
+    (BIM) is the official language among the deaf community in Malaysia. It is also
+    the first language of Deaf Malaysians of their daily communication. In chapter
+    2.2 the Decision Tree has been choose as the recommendation techniques
+    because it is easy to understand, illustrate and perform. It makes decisions
+    depending on strict rules and it is benefical in identification of the sign language
+    hand gestures and translate them correctly. The using of mobile application in
+    chapter 2.3 is choosen because mobile devices are commonly used and it is
+    convenient to work with. This enables users to use the system at any time and
+    plac, therefore more applicable in real time sign languages translation. For the
+    methodology explained in chapter 2.4, Iterative and Incremental model is the
+    most suitable for the project since it enables to construct and enhance the system
+    step by step. As this project has complexity functions such as real-time sign
+    language recognition, it allows dividing the development into separate and test-
+    able sections. For related work as mentioned in chapter 2.5, the existing mobile
+    application often focuses on American Sign Language (ASL) learning modules
+    which makes the learning of the Malaysian Sign Language (MSL) more difficult
+    by the Malaysian users and there is a limitation translation of the existing
+    application.
+
+
+                                          27
+2.7 Chapter Summary
+   In summary, Chapter 2 require in-depth literature review of the important
+   components involved with the development of SIGNLINK a Real - Time
+   Translation of Malaysian Sign Language (BIM). It started with a topic about the
+   significance of sign language in Deaf community and general public to get along
+   with the communicational gap between deaf people and others people that can
+   hear. In this chapter also, explored the different varities of sign languages
+   especially on development and acceptance of Bahasa Isyarat Malaysia (BIM) in
+   Malaysia. Futhermore, the techniques suggested are also being discussed in this
+   chapter, which the use of Decision Tree, Rule-Based and Template Matching
+   techniques is to identify the hand gestures. The benefit as well as drawbacks of
+   these technologies on the mobile application set up were full of challenges.
+   Moreover, this chapter presented the various system platforms which mobile
+   apps and web-based systems as the assessed development approaches. While,
+   the Itrative and Incremental methodology approaches was determined as the best
+   one to use in this project because of its flexibility, the feedback incorporations,
+   and the way it suits the mobile applications development cycle. This literature
+   review founded the design and development of the proposed system by aligning
+   it to the best practice that can address the needs of deaf and general public in
+   Malaysia.
+
+
+
+
+                                        28
+                                   CHAPTER 3
+
+
+
+
+                               METHODOLOGY
+
+
+
+
+This chapter describes the project’s methodology that used. The chapter also includes
+the requirements for system development, the relevant procedure, and each phase of
+project’s development. The project objectives were achieved through the application
+of this methodology. Futhermore, this chapter also includes an overview of each phase
+and task based on the chosen System Development Life Cycle (SDLC) model. For this
+chapter, the technique chosen for this project is Iteration and Incremental Method and
+for this project only covers up requirement gathering, design and develop phases.
+Testing and implementation phases are not included in this project due to time
+constraints and cost issues. It is all about finishing the process of development.
+
+
+
+
+3.1 Iterative and Incremental Methodology
+
+
+      Iterative and Incremental methodologies are essential frameworks in software
+      development, emphasizing flexibility and continuos improvement. Iterative give
+      a meaning to a refine and improvement repeatedly it also has a same part of the
+      system may be revisited and improved in the next or later cycles. This system is
+      developed in a small portion which knows as Increments and every increments
+      adds a piece of functionality and after each increment, the software is tested and
+      posibbly delivered. The number of of iterations is determined during the stages
+      of requirements elicitation and design development.
+
+      Iterative and Incremental process models for mobile application development,
+      emphasizing the importance of selecting appropriate characteristic. In the
+      context of mobile applications systems, a variant of semi-structured models
+      would identify the most suitable methodology, since the comprehensive design
+                                           29
+of the overall arhitecture in advance as required by incremental models. The
+benefits of these methodologies in delivering improved quality of mobile
+applications system efficiently, particularly for Android development.
+This model is structured with the following key phase :
+        •   Requirement Gathering : Determining and documenting of the
+            system requirements.
+        •   Iteration : This stages consists of several smaller parts :
+            a) Design : Planning the system structure and building it step-by-
+                 step through the process.
+            b) Develop : Improving the design of the development progresses.
+
+
+
+
+   Figure 3.1 Iterative and Incremental Model for SIGNLINK : Real-Time Translation of
+        Malaysian Sign Language (BIM), (Sources : Precious & Akpofure, 2021b)
+
+
+Table 3.1 reveals the phases that will be applied in the development of this
+project, which will be focuses on design and develop phases as highlighted on
+Figure 3.1. Each of the phases consists of a number of activities with the
+deliverables that directly meet the objective of this project.
+
+
+
+
+                                       30
+3.2 Phases
+
+    The phases are designed to ensure that every stage of development process is
+    structured, focusing on succession of design and development processes with an
+    aim of having a successful system. The overview of each phase is provided
+    below :
+
+
+    Table 3.1 The project framework for SIGNLINK : Real – Time Translation of Malaysian Sign
+                                         Language (BIM)
+
+        Phase           Iteration          Activities         Deliverables       Objective
+
+
+
+     Requirement     N/A               a) Construct         a) Survey and      Objective 1 :
+     Gathering                         survey and           interview          To gather and
+                                       interview            questions.         analyze the
+                                       questions for                           SIGNLINK :
+                                       stakeholder and      b) Problem         Real-Time
+                                       users.               statement and      Translation
+                                                            project scope.     Malaysian
+                                       b) Conduct virtual                      Languagre
+                                       interviews and       c) Collect data    (BIM).
+                                       survey with
+                                       stakeholder and      d) Software
+                                       users.               Requirement
+                                                            Specifications
+                                       c) Analyze from      (SRS)
+                                       the survey and           • Use Case
+                                       interviews to                 Diagram
+                                       create a system          • Domain
+                                       requirement.                  Class
+                                                                     Diagram
+                                       d) Document              • Activity
+                                       requirement.                  Diagram
+                                                                • Sequenc
+                                                                     e
+                                                                     Diagram
+
+
+
+
+                                           31
+Design    Iteration 1 :       a)   Design UI       a)   UI wireframe     Objective 2 :
+          Main                     layout for           (Canva /         To design
+          Translation              camera and           Figma) for       mobile-based
+          Feature (hand            text output.         storyboard       application for
+          gesture to text )                                              Deaf
+                              b) Create design     b) Design             community
+                                 diagram and          diagram :          and the public
+                                 database             - Design           based on
+                                                      Class              analyzed
+                                                      Diagram            requirement.
+                                                      (DCD)
+                                                      - Entity
+                                                      Realtionship
+                              c)   Document           Diagram
+                                   the design.        (ERD)
+
+                                                   c)   Software
+                                                        Design
+                                                        Document
+                                                        (SDD).
+Develop                       a)   Develop the     a)   Intergrate the   Objective 3 :
+                                   database             database         To develop an
+                                                        system using     application of
+                                                                         SIGNLINK :
+                                                        Firebase
+                                                                         Real-time
+                                                                         Translation Of
+                              b) Develop BIM       b) SIGNLINK :         Malaysian
+                                 hand sign            Real – Time        Sign
+                                 detection            Translation        Language
+                                 using                Of Malaysian       (BIM)
+                                 MediaPipe            Sign
+                                                      Language
+                                                      mobile apps
+
+
+Design    Iteration 2 :       a)   Design UI for   a)   UI mockups       Objective 2 :
+          Learning                 learning             design           To design
+          Module                   module               (Canva or        mobile-based
+                                   content              Figma).          application for
+                                   (content,                             Deaf
+                                   history)                              community
+                                                                         and the public
+                              b) Define user       b) Use Case           based on
+                                 flow diagram         Diagram            analyzed
+                                 for learning         (UCD)              requirement.
+                                 process
+
+
+                              c)   Document all    c)   Software
+                                   of the design        Design
+                                                        Documentati
+                                                        on (SDD)
+
+
+                                   32
+Develop                              a) Implement           a)   Apps design    Objective 3 :
+                                        UI                       interface      To develop an
+                                        components                              application of
+                                        based on                                SIGNLINK :
+                                        learning                                Real-time
+                                        module                                  Translation Of
+                                        designs                                 Malaysian
+                                     b) Intergrate          b) Content          Sign
+                                        learning               embedded on      Language
+                                        content (basic         mobile apps      (BIM).
+                                        lesson text)
+
+                                     c)     Update SDD
+                                            for the         c)   Updated
+                                            changes              SDD
+                                            made during
+                                            development
+
+
+
+
+Phase 1 : Requirement Gathering
+
+The process of requirement gathering is to determine the software demands.
+This process invlove collecting and understanding of stakeholders and users
+needs. The question of survey has been construct to conduct an interview
+session with the stakeholders which Encik Hafizan, Association Secretary at
+Society Deaf of Johor (SDJO) on 7th May 2025. The online interview session
+are carried out using Google Meet. The interview questions with Encik Hafizan
+are shown in Table 3.2, while Table 3.3 is the survey question for the general
+public in Malaysia that has been posted on a social media platform.
+
+
+                Table 3.2 Question and Answer with Encik Hafizan, Association Secretary
+
+          NO.     QUESTION                       ANSWER
+          1       What is scope of               It is formed in 1997 as the Society Deaf of
+                  organization in Society        Johor, a charitable organization. It also
+                  Deaf of Johor?                 actively helping the Deaf community in many
+                                                 ways and assists interpreter services in the
+                                                 whole of their organization.
+
+          2       How the sign language is       Malaysia has two major types of sign
+                  actually, and how it used      language. Kod Tangan Bahasa Malaysia
+                  in terms of education and      (KTBM) is primaily applied in education
+                                            33
+    also for the daily               systems because it contains grammatical
+    communication?                   affixes in trying to understand the formal
+                                     teachings. Bahasa Isyarat Malaysia (BIM) on
+                                     the other hand is popularly used by the Deaf
+                                     community in their daily communication.
+
+3   What are the main                Enhancing communication between the Deaf
+    challenges that the Deaf         and the individuals that cannot communicate
+    community faces in               via sign language is one of the greatest
+    communicating with the           challenges they have to encounter especially
+    general public who have          in the public domains like clinics, government
+    no knowledge of sign             offices. This issue has seen many Deaf people
+    language?                        speak out of the fact that life would be much
+                                     easier should the population have the basic
+                                     understanding and acquaintance with sign
+                                     language.
+
+4   Do you think that general        Overall, the Malaysian Sign Language shows
+    public is interested in          no interest in the general population willing to
+    learning Malaysian Sign          learn it. This can be seen in the low population
+    Language (BIM), or you           of the interpreters in the nation. The reason
+    think that they are still        may be the absence of exposure or personal
+    lake of awareness and            contact to the Deaf community like non-
+    motivation?                      presence of Deaf family members.
+
+5   Have you ever used any           To answer your question, yes I have used a
+    applications to translate        site known as BIM Sign Bank. It is however, a
+    sign language before?            bit inconvenient because it cannot be accessed
+                                     as a mobile application unlike other
+                                     applications and can only be used with a web
+                                     browser.
+
+
+6   Which parts of daily             Overall, such facilities as restaurants are easy
+    communication (such as           to work in because a customer just needs to
+    clinics,service counters, or     point at the menu. But in a more complicated
+    supermarkets) most need          service environment like in the hospital or in
+    helps of a sign language         the government counters, real time translation
+    real-time translation app?       devices will very much be in demand so that
+                                     communication can be served better.
+
+
+
+
+7   Do you think that the            InshaAllah, It is not the first time that many
+    project of this mobile           students have interviewed the Deaf
+    application will help the        community, yet none of them had come up
+    Deaf community and the           with a real-time translation application such as
+    general public would have        the SIGNLINK project.
+    a better understanding and
+    respect of sign language?
+
+8   Is there any suggestion of       I think it will be desirable to present an
+    features that you think are      assessment tool or learning module. In this
+    important to include in          way, not only when a user is using the app to
+    this project?                    translate but also when he/she learns and
+                                     comprehends sign language it is easier to fill it
+                                     in.
+
+
+                                34
+                        Table 3.3 Question from survey from sessions
+
+                                              QUESTIONS
+         NO.
+                 What is your age range?
+           1.
+                 Have you heard of Bahasa Isyarat Malaysia (BIM) before?
+           2.
+                 How familiar are you with Bahasa Isyarat Malaysia (BIM)?
+           3.
+                 Do you think it is important for Malaysians to learn the basics of Bahasa
+           4.
+                 Isyarat Malaysia (BIM)?
+                 Have you ever interacted with someone who is Deaf or hard of hearing?
+           5.
+
+                 If yes, how did you communicate with them?
+           6.
+                 What do you think are the biggest barriers to communicating with the
+           7.
+                 Deaf community
+                 Would you like to use a mobile app that translates Bahasa Isyarat
+           8.
+                 Malaysia (BIM) into written language?
+                 VIDEO-TO-TEXT TRANSLATION :
+           9.
+                 Based on the explanation above, how much do you like the idea of
+                 having a Video-to-Text Translation Bahasa Isyarat Malaysia (BIM)
+                 translation app?
+                 Would you be willing to recommend such an app to friends or family?
+           10.
+
+
+
+
+Finally, the requirements will be presented using a range of diagrams, which
+will serve as the base for developing the Software Requirement Specification
+(SRS) document.These diagrams help to clearly outline and organize the
+system’s functional and non-functional requirements. These include :
+
+   •   Use Case Diagram : To show how users interact with the system and
+       what functions are available to them.
+   •   Domain Class Diagram : To represent the key entities in the system and
+       how they are related.
+   •   Activity Diagram : To describe the flow of processes or activities within
+       the system.
+
+
+
+                                     35
+    •   Sequence Diagram : To illustrate how system components
+        communicate with each other in a specific time sequence.
+
+Phase 2 : Design
+
+Iterative and Incremental methodology the design phase starts with the
+planning of basic structure and the components of the systems. Instead of
+designing the whole system at once, this phase only covers what is needed for
+the current iteration. For SIGNLINK mobile application, it might involve
+designing how a specific gesture will be detected or how the user interface
+should appear.
+
+Iteration 1 : Main Translation Feature (BIM to Text)
+
+In the first phase is design iteration, this allign to creating the most reuqired
+functionality of the SIGNLINK system that is to interpret the BIM hand signs
+into text. This involved the early thinking about the way the user would
+communicate with the system. The design activities started with the mapping
+of the user interface (UI), especially the camera input functionality, which how
+to captures a hand sign gestures are taken and the output area which where the
+translated text should appear. It also need to ensure that the interface would
+have to be user-friendly and understandable since Deaf users that might have a
+require a high level of visual clarity.
+
+Alongside the UI carried out a research to come up with the most suitable
+dataset to be used in detecting hand signs. These data are important in the
+training process of the machine learning model that will identify the BIM
+gestures. All design componenets, including the interfaces wireframes such as
+Canva and Figma, detailed class diagrams (DCD), and the Software Design
+Document (SDD) were document in detail. This iteration addressed of the
+Objective 2, which focused on designing a mobile application to meet the
+specific communication needs of the Deaf community and to ensure it could
+be understood and used by the general public as well.
+
+
+
+
+                                    36
+Iteration 2 : Learning Module
+The second iteration of the design phase is intended to be focused on the
+learning module of the application targeted at the deaf community and the
+general public in Malaysia, which will be on mobile-based. These involve the
+design of user interface in the learning module including the history of content
+and of the sign language. There is also the definition of clear user flow diagram
+which will describe the learning process in the app. Every design work is
+captured in a UI mock-up via Canva or Figma to show device design
+representations, and the interaction of users is represented in Use Case Diagram
+(UCD). Furthermore, an elaborate Software Design Documentation (SDD) is
+also created to justify the design choices in accordance with Objective 2 that is
+to develop a user- friendly and accessible application by basing it on the other
+requirements that were studied.
+
+Phase 2 : Develop
+
+Development phase that actual building up of the software begin. Developers
+implement code based on the designs and specifications that have been
+generated at previous stages using correct programming languages,
+frameworks, and tools that suits for the system. It is the stage that is involved
+in translating design documents as well as the system requirements into a
+working software product. It usually involves assemble parts of system, for
+example UI, database, algorithm development set ups.
+
+Iteration 1 : Main Translation Feature (BIM to Text)
+
+This phase manifest the transition from the design to actual coding and
+implementation. The first development seek on intergrating the camera
+functionality into the application, which is the backbone of real-time sign
+recognition. It required an effective camera module to represent hand gestures
+correctly regardless of the lighting conditions and angles. After the successful
+intergration into the camera, the development passed to the implementation of
+the BIM hand sign detection system. To implement those, the high-power of
+machine learning framework such as MediaPipe were utilized and the
+
+
+                                   37
+application read and interprets sign language movement using capture the hand
+gestures.
+
+In this iteration, a dataset from Kaggle was used to train and test the sign
+detection models. The dataset provided a variety of labeled images
+corresponding to BIM gestures, which allowed the system to learn patterns and
+perform real-time detection. The most important deliverables were the
+intergration of the working camera and the initial sign recognition feature. And
+all the key deliverables from this phase are contributing to Objective 3 which
+is to develop an application of SIGNLINK : Real-Time Translation of
+Malaysian Sign Language (BIM).
+
+Iteration 2 : Learning Module
+
+During the development process of Iteration 2, attention will be paid to the
+implementation of the developed learning module. These involve the
+construction and the integration of user interface (UI) elements that were
+designed using the mockups that were drafted during the design phase. The
+interface will be designed in a responsive, appealing and user friendly manner
+that can be accessible by both the deaf and the general public in Malaysia. On
+learning content like the simple sign language lessons and the associated text
+materials have been built right into the mobile application, so that the users can
+start learning content right after learning the application. With the development
+continuing, the Software Design Documentation (SDD) will be constantly
+modified to accommodate any modification to the structure, components, or
+flow of the application, so that the documentation is always in step with the
+actual system. These work efforts are addressed under Objective 3 of the
+project, namely to create a functional and content rich mobile application
+(SIGNLINK : Real-time Translation of Malaysian Sign Language (BIM)) that
+can improve communication and learning of the target users.
+
+
+
+
+                                   38
+To develop this project, the following hardware and software requirements are
+shown in Table 3.4 and 3.5 respectively.
+
+                         Table 3.4 Hardware specification
+
+
+  No.      Hardware                              Description
+
+ 1.     Laptop           Brand : HP
+                         Model : 14-bs581Tu
+                         Chipset : Intel Core i3-6006U
+                         Memory : 4GB
+                         OS : Windows 11
+
+
+
+
+                         Table 3.5 Software specifications
+
+
+  No.      Software                              Description
+
+ 1.     Software         Flutter , MediaPipe
+        platform
+
+ 2.     Database         Firebase Realtime Database
+
+
+ 3.     Design tools     Figma, Canva
+
+
+ 4.     Documentation    Microsoft Word
+
+
+ 5.     Browser          Google Chrome
+
+
+
+
+The Intel core i3, 4GB of DDR4 RAM with 128GB Pcle SSD and Windows
+10 for HP 14-bs581Tu laptop. It can be used in terms of basic development like
+coding, user interface design and basic testing for SIGNLINK system. The
+system is developed using Android studio to build the mobile app, Python with
+MediaPipe Google maintains an open-source library, which is a framework
+ready-to-use. Firebase is used to store and manage the app’s data. For designing
+the app interface and presentations Figma and Canva are used. Microsoft Word
+has been used for the preparation of documentations and Google Chrome is
+used to access online tools during development.
+                                      39
+3.3 Summary
+
+   In conclusion, this chapter describes through the project mobile application, the
+   process of this project is reliant on the Iterative and Incremental Model. This
+   model has been implemented due to the possibility to develop and refine the
+   system step by step which is fitting to the mobile apps that often should be
+   flexible and continuous improvements. The three chapters describe the
+   requirement gathering, design and development stages as the major phases. In
+   the gathering stage, a survey and interviews of stakeholders on their needs as
+   users were carried out. The design process was aimed at the development of user
+   interface and system architecture of major functions, such as real-time
+   translation support, and learning section. The features were developed during the
+   development phase with such tools as Flutter, Firebase, MediaPipe, etc. and each
+   iteration advanced the development. This project will only be first of three
+   phases which requirement gathering, design and develop.
+
+
+
+
+                                       40
+                                     REFERENCES
+
+Abdillah, M. H., Sabilah, M. A. P., Suherman, A., & Astharini, D. (2023). Product
+    Defect Detection using Image Template Matching with MATLAB. EXSACT-A,
+    1, 63. https://doi.org/10.36722/exc.v1i1.2344
+Agab, S. E., & Chelali, F. Z. (2023). New combined DT-CWT and HOG descriptor for
+    static and dynamic hand gesture recognition. Multimedia Tools and Applications,
+    82(17), 26379–26409. https://doi.org/10.1007/s11042-023-14433-x
+Alzeyani, E. M. M., & Szabo, C. (2022). A study on the methodology of Software
+    Project Management used by students whether they are using an Agile or
+    Waterfall methodology. 20th Anniversary of IEEE International Conference on
+    Emerging ELearning Technologies and Applications, ICETA 2022 - Proceedings,
+    22–27. https://doi.org/10.1109/ICETA57911.2022.9974749
+Azmi, A., Zainuddin, N., Aminordin, A., & Mohamad, M. (n.d.). GDM-PREP: A Rule-
+   Based Technique to Enhance Early Detection of Gestational Diabetes Mellitus.
+   In IJACSA) International Journal of Advanced Computer Science and
+   Applications (Vol. 14, Issue 7). www.ijacsa.thesai.org
+Bew, G. E. (2013). Iterative and Incremental System Lifecycle Development.
+Chris Tozzi. (2025, May 9). What is an incremental approach in agency project
+     management? https://www.wrike.com/project-management-guide/faq/what-is-
+     iterative-incremental-development/
+Dakhare, K., Wankhede, V., & Verma, P. (2024). A Survey on Recognition and
+    Translation System of Real-Time Sign Language. 2024 2nd DMIHER
+    International Conference on Artificial Intelligence in Healthcare, Education and
+    Industry,                            IDICAIEI                              2024.
+    https://doi.org/10.1109/IDICAIEI61867.2024.10842738
+Darul Ridzuan, P. (n.d.). Real Time Malaysian Sign Language (MSL) Translator-
+    Tuturjom.
+Duc Toan. (2024, July 1). In-depth Explanation Of Iterative and Incremental
+    Development.        https://reliasoftware.com/blog/iterative-and-incremental-
+    development?
+Eldeen, S., & Mounir, A. (n.d.). Software engineering for mobile applications, a survey
+    on challenges and solutions.
+Fawareh, H., Al-Smadi, Y., Saadeh, R., Fawareh, F. A. N., Elrashidi, A., & Al-Shdaifat,
+    H. M. (2024). A Comparative Study between Agile and Waterfall Methodologies
+    during Software Development Process. 2024 25th International Arab Conference
+    on            Information           Technology,             ACIT             2024.
+    https://doi.org/10.1109/ACIT62805.2024.10877239
+
+
+                                          41
+Ganugapati, S. A., & Prabhu, S. (2023). Unifying Governance, Risk and Controls
+    Framework Using SDLC, CICD and DevOps. Proceedings of the 8th
+    International Conference on Communication and Electronics Systems, ICCES
+    2023, 1797–1802. https://doi.org/10.1109/ICCES57224.2023.10192730
+Gill, A. Q. (2025). Agile System Development Lifecycle for AI Systems: Decision
+      Architecture. http://arxiv.org/abs/2501.09434
+Hao, L. C., Nugraha, R. A., Md Fudzee, M. F., Ismail, M. N., Syamsuar, D., Dalim, C.
+    S., Witarsyah, D., Senan, N., Nurhayati, I. K., & Sugiat, M. A. (2022). Mobile
+    Malaysian Sign Language Application. Proceedings - International Conference
+    Advancement in Data Science, E-Learning and Information Systems, ICADEIS
+    2022. https://doi.org/10.1109/ICADEIS56544.2022.10037539
+Kemper, H.-G., & Wolf, E. (n.d.). ITERATIVE PROCESS MODELS FOR MOBILE
+   APPLICATION SYSTEMS: A FRAMEWORK.
+Kolivand, H., Kannan, D. D., & Asadianfam, S. (2022). A Web Based British Sign
+    Language System. Proceedings - 2022 5th International Conference of Women in
+    Data Science at Prince Sultan University, WiDS-PSU 2022, 79–84.
+    https://doi.org/10.1109/WiDS-PSU54548.2022.00028
+Laipaka, R. (n.d.). Pemanfaatan Framework Bootstrap Dalam Menghasilkan Website
+    Penjualan Online Responsif 280 Jurnal ENTERJuly201xIJCCS Pemanfaatan
+    Framework Bootstrap Dalam Menghasilkan Website Penjualan Online Responsif.
+Lingvano – Learn sign language online. (n.d.). Retrieved June 19, 2025, from
+    Lingvano – Learn sign language online.
+Modi, D., R, S. C., Vaidya, A. S., Venkatachalam, C., Neerugatti, V., & R, M. T. (n.d.).
+   3 th IEEE International Conference on Communication Systems and Network
+   Technologies-2024 Action Detection for Sign Language using Machine Learning
+   Algorithms. https://doi.org/10.1109/CSNT.2024.94
+Mokhtar, R., & Khayyat, M. (2022). A Comparative Case Study of Waterfall and Agile
+   Management. SAR Journal - Science and Research, 52–62.
+   https://doi.org/10.18421/sar51-07
+Nasrullah Nazaruddin. (2024, April 30). SignVision — A Real-time Mobile Sign
+    Language       Recognition      Application     built   using      ChatGPT.
+    https://medium.com/@nesruler/signvision-a-real-time-mobile-sign-language-
+    recognition-application-using-chatgpt-1ce73a0c6a55
+Noble, F., Xu, M., & Alam, F. (2023). Static Hand Gesture Recognition Using
+    Capacitive      Sensing    and    Machine  Learning.  Sensors,    23(7).
+    https://doi.org/10.3390/s23073419
+Omonije, A. (2024). Agile Methodology: A Comprehensive Impact on Modern
+   Business Operations. International Journal of Science and Research (IJSR),
+   13(2), 132–138. https://doi.org/10.21275/sr24130104148
+
+
+                                          42
+Pandian, K., Mohd Razman, M. A., Mohd Khairuddin, I., Abdullah, M. A., Ab Nasir,
+    A. F., & Mat Isa, W. H. (2023). Sign Language Recognition using Deep Learning
+    through      LSTM      and     CNN.      MEKATRONIKA,          5(1),   67–71.
+    https://doi.org/10.15282/mekatronika.v5i1.9410
+Panić, N. (2023). American Sign Language Alphabet Recognition and Translation.
+     312–319. https://doi.org/10.15308/sinteza-2023-312-319
+Pargaonkar, S. (n.d.). A Comprehensive Research Analysis of Software Development
+    Life Cycle (SDLC) Agile & Waterfall Model Advantages, Disadvantages, and
+    Application Suitability in Software Quality Engineering.
+Precious, B., & Akpofure, N. (2021a). A Comparative Analysis of Software
+     Development Methodologies. In International Journal of Research and
+     Innovation in Applied Science. www.rsisinternational.org
+Precious, B., & Akpofure, N. (2021b). A Comparative Analysis of Software
+     Development Methodologies. In International Journal of Research and
+     Innovation in Applied Science. www.rsisinternational.org
+Proctor, H., & Cormier, K. (2023). Sociolinguistic Variation in Mouthings in British
+     Sign Language: A Corpus-Based Study. Language and Speech, 66(2), 412–441.
+     https://doi.org/10.1177/00238309221107002
+Rahul       Awati.     (2023,      June      13).      iterative       development.
+    https://www.techtarget.com/searchsoftwarequality/definition/iterative-
+    development
+Sagar, P., & Vandana Choudhary, M. (2020). Issue 2 www.jetir.org (ISSN-2349-5162).
+    In JETIR2002311 Journal of Emerging Technologies and Innovative Research
+    (Vol. 7). JETIR. www.jetir.org
+Saiful Bahri, I. Z., Saon, S., Mahamad, A. K., Isa, K., Fadlilah, U., Ahmadon, M. A.
+     Bin, & Yamaguchi, S. (2023). Interpretation of Bahasa Isyarat Malaysia (BIM)
+     Using SSD-MobileNet-V2 FPNLite and COCO mAP. Information (Switzerland),
+     14(6). https://doi.org/10.3390/info14060319
+Sendek, K., Corina, D. P., Cates, D., Traxler, M. J., & Swaab, T. Y. (2023). L1
+    referential features influence pronoun reading in L2 for deaf, ASL–English
+    bilinguals. Bilingualism: Language and Cognition, 26(4), 738–750.
+    https://doi.org/10.1017/s1366728923000020
+Singh, M., Nandal, P., Bura, D., & Jindal, S. (2024). Industrialized Implementation of
+    Agile Methodology. Proceedings - IEEE 2024 1st International Conference on
+    Advances in Computing, Communication and Networking, ICAC2N 2024, 819–
+    824. https://doi.org/10.1109/ICAC2N63387.2024.10895789
+Sofiah Sajap, Norhanifah Murli, & Nurul Amirah Paham. (2020). JARI – Malaysian
+     Sign Language Translator .
+
+
+
+                                         43
+Susanto, H., Syavitri, V. S., Yanto, D., & Karyono. (2023). Design a Web-based
+    Education Development Contribution Payment Application at SDIT Tahfidz
+    Bintangku. Bit-Tech, 6(1), 66–77. https://doi.org/10.32877/bt.v6i1.865
+Thanh Son Huynh, Duc Tung Tran, Quoc Hung Vu, & Luong Anh Tuan Nguyen. (n.d.).
+    III.     THE       SYSTEM        DESIGN     AND     IMPLEMENTATION.
+    https://doi.org/10.24018/ejece.2021.6.4.448
+Watkins, F., Webb, S., Stone, C., & Thompson, R. L. (2022). Language aptitude in the
+    visuospatial modality: L2 British Sign Language acquisition and cognitive skills
+    in British Sign Language-English interpreting students. Frontiers in Psychology,
+    13. https://doi.org/10.3389/fpsyg.2022.932370
+Yahya, N., & Maidin, S. S. (2022). The Waterfall Model with Agile Scrum as the
+    Hybrid Agile Model for the Software Engineering Team. 2022 10th International
+    Conference on Cyber and IT Service Management, CITSM 2022.
+    https://doi.org/10.1109/CITSM56380.2022.9936036
+Yegen, C. (n.d.). Araştırma Makalesi SPEED, SIMULTANEITY AND
+    INTERACTION IN NEW MEDIA: A STUDY ON MOBILE APPLICATION
+    NEWS.
+Zhu, H., Liu, C., Zhang, Y., & Shi, W. (2022). A Rule-Based Decision Support Method
+     Combining Variable Precision Rough Set and Stochastic Multi-Objective
+     Acceptability Analysis for Multi-Attribute Decision-Making. Mathematical
+     Problems in Engineering, 2022. https://doi.org/10.1155/2022/2876344
+
+
+
+
+                                        44
+APPENDICES
+
+
+
+
+    45
+APPENDIX A : SUPPORTING EVIDENCE
+
+
+A1 : Online interview session through Google Meet with Society Deaf of
+Johor (SDJO)
+Name : Encik Hafizan Associatation Secretary at Society Deaf of Johor
+(SDJO)
+
+
+
+
+A2 : Whatsapp conversation
+
+
+
+
+                                 46
+APPENDIX B : SURVEY DATA
+
+
+B1 : A survey was conducted to the general public in Malaysia that posted on social
+media platforms.
+
+
+
+
+       Question :
+
+
+
+
+                                         47
+48
+49
+VIDEO -TO-TEXT-TRANSLATION :
+
+
+
+
+                        50
+51
+

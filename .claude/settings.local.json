@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter analyze:*)",
+      "Bash(flutter run:*)",
+      "Bash(timeout 30 bash:*)",
+      "Bash(timeout 60 bash:*)",
+      "Bash(timeout 20 bash:*)",
+      "Bash(timeout 5 cat:*)",
+      "Bash(adb logcat:*)",
+      "Bash(tee:*)",
+      "Bash(timeout 90 bash:*)",
+      "Bash(adb shell input:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
